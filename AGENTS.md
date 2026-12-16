@@ -29,6 +29,10 @@ Current lessons:
 - `10-pointers/` - `pointers.c`, `run.sh`
 - `11-structs-enums/` - `structs.c`, `run.sh`
 - `12-dynamic-memory/` - `heap.c`, `run.sh` (malloc/free, try valgrind)
+- `13-threads/` - `threads.c`, `run.sh` (pthreads basics: create, join, results, links `-pthread`)
+- `14-mutex/` - `mutex.c`, `run.sh` (data race vs mutex)
+- `15-semaphore/` - `semaphore.c`, `run.sh` (counting semaphore, signaling)
+- `16-channel/` - `channel.c`, `run.sh` (channel built from mutex + condition variables)
 
 ## Conventions
 
