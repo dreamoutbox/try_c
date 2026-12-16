@@ -33,6 +33,7 @@ Current lessons:
 - `14-mutex/` - `main.c`, `run.sh` (data race vs mutex)
 - `15-semaphore/` - `main.c`, `run.sh` (counting semaphore, signaling)
 - `16-channel/` - `main.c`, `channel.c`, `channel.h`, `run.sh` (channel built from mutex + condition variables)
+- `17-rwlock/` - `main.c`, `run.sh` (read-write lock: many readers or one writer)
 
 ## Conventions
 
