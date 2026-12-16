@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Compile and run loops.c.
+# Compile and run main.c.
 # Usage: ./06-loops/run.sh   (works from any directory)
 set -euo pipefail
 
@@ -9,6 +9,6 @@ BUILD_DIR="$LESSON_DIR/build"
 mkdir -p "$BUILD_DIR"
 
 # -Wall -Wextra: show common mistakes; -std=c17: use the C17 standard.
-gcc -Wall -Wextra -std=c17 -o "$BUILD_DIR/loops" "$LESSON_DIR/loops.c"
+gcc -Wall -Wextra -std=c17 -o "$BUILD_DIR/loops" "$LESSON_DIR/main.c"
 
 "$BUILD_DIR/loops"

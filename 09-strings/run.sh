@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Compile and run strings.c.
+# Compile and run main.c.
 # Usage: ./09-strings/run.sh   (works from any directory)
 set -euo pipefail
 
@@ -9,6 +9,6 @@ BUILD_DIR="$LESSON_DIR/build"
 mkdir -p "$BUILD_DIR"
 
 # -Wall -Wextra: show common mistakes; -std=c17: use the C17 standard.
-gcc -Wall -Wextra -std=c17 -o "$BUILD_DIR/strings" "$LESSON_DIR/strings.c"
+gcc -Wall -Wextra -std=c17 -o "$BUILD_DIR/strings" "$LESSON_DIR/main.c"
 
 "$BUILD_DIR/strings"
